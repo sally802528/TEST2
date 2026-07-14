@@ -1,7 +1,9 @@
 ﻿[
     {
         "url":  "/1.gif",
-        "type":  "image/gif"
+        "type":  "image/gif",
+        "title":  "測試",
+        "info":  "test"
     },
     {
         "url":  "/2.jpg",
@@ -17,7 +19,7 @@
     },
     {
         "url":  "/5.mkv",
-        "type":  "video/mkv"
+        "type":  "video/x-matroska"
     },
     {
         "url":  "/6.mp4",
