@@ -1,0 +1,30 @@
+﻿[
+    {
+        "url":  "/1.gif",
+        "type":  "image/gif"
+    },
+    {
+        "url":  "/2.jpg",
+        "type":  "image/jpeg"
+    },
+    {
+        "url":  "/3.png",
+        "type":  "image/png"
+    },
+    {
+        "url":  "/4.avif",
+        "type":  "image/avif"
+    },
+    {
+        "url":  "/5.mkv",
+        "type":  "video/mkv"
+    },
+    {
+        "url":  "/6.mp4",
+        "type":  "video/mp4"
+    },
+    {
+        "url":  "/9.webp",
+        "type":  "image/webp"
+    }
+]
